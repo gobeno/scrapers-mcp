@@ -1,4 +1,4 @@
-# gobeno scrapers: MCP server
+# Poliaris scrapers: MCP server
 
 Five web scrapers as MCP tools for Claude, Cursor, ChatGPT and any MCP client:
 
@@ -23,7 +23,7 @@ OAuth clients sign in to Apify on first use. Others send `Authorization: Bearer 
 ## Claude Code
 
 ```bash
-claude mcp add --transport http gobeno-scrapers "https://mcp.apify.com/?tools=gobeno77/google-maps-places,gobeno77/youtube-scraper,gobeno77/google-search-results,gobeno77/google-ads-transparency,gobeno77/instagram-posts-scraper"
+claude mcp add --transport http poliaris-scrapers "https://mcp.apify.com/?tools=gobeno77/google-maps-places,gobeno77/youtube-scraper,gobeno77/google-search-results,gobeno77/google-ads-transparency,gobeno77/instagram-posts-scraper"
 ```
 
 ## Cursor, Windsurf, VS Code (JSON config)
@@ -31,7 +31,7 @@ claude mcp add --transport http gobeno-scrapers "https://mcp.apify.com/?tools=go
 ```json
 {
   "mcpServers": {
-    "gobeno-scrapers": {
+    "poliaris-scrapers": {
       "url": "https://mcp.apify.com/?tools=gobeno77/google-maps-places,gobeno77/youtube-scraper,gobeno77/google-search-results,gobeno77/google-ads-transparency,gobeno77/instagram-posts-scraper",
       "headers": { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
     }
@@ -43,6 +43,6 @@ claude mcp add --transport http gobeno-scrapers "https://mcp.apify.com/?tools=go
 
 Settings > Connectors > Add custom connector, paste the server URL.
 
-Scrapers on Apify: https://apify.com/gobeno77
+Website: https://poliaris.com/mcp/ · Scrapers on Apify: https://apify.com/gobeno77
 
 Not affiliated with Google, YouTube, Instagram or Meta. Public data only.
