@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gobeno/scrapers",
   "title": "Poliaris scrapers",
-  "description": "Public TikTok, Instagram, Threads, X and Pinterest posts, video search and Meta ads. Pay per result.",
-  "version": "2.0.0",
+  "description": "TikTok, Instagram, X, YouTube, Google Maps and Google Search data, Meta and Google ads. Per result.",
+  "version": "2.1.0",
   "repository": {
     "url": "https://github.com/gobeno/scrapers-mcp",
     "source": "github"
