@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gobeno/scrapers",
   "title": "Poliaris scrapers",
-  "description": "Google Maps, YouTube, Google Search, Google Ads and Instagram scrapers, pay per result.",
-  "version": "1.0.1",
+  "description": "Public TikTok, Instagram, Threads, X and Pinterest posts, video search and Meta ads. Pay per result.",
+  "version": "2.0.0",
   "repository": {
     "url": "https://github.com/gobeno/scrapers-mcp",
     "source": "github"
@@ -11,7 +11,15 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=gobeno77/google-maps-places,gobeno77/youtube-scraper,gobeno77/google-search-results,gobeno77/google-ads-transparency,gobeno77/instagram-posts-scraper"
+      "url": "https://poliaris.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Poliaris key (pol_...). Get one at https://poliaris.com/api-keys/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
     }
   ],
   "websiteUrl": "https://poliaris.com/mcp/"
